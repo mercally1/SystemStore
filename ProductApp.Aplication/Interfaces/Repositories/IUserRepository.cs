@@ -13,8 +13,8 @@ namespace ProductApp.Application.Interfaces.Repositories
 		
 		Task CreateAsync(User user);
 
-		Task UpdateAsync(int id, User user);
-
 		Task DeleteAsync(User user);
+
+		Task UpdateUserAsync(User updateUser);
 	}
 }

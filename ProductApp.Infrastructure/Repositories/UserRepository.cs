@@ -24,7 +24,7 @@ namespace ProductApp.Infrastructure.Repositories
 			await context.Users.AddAsync(user);
 		}
 
-		public  Task UpdateAsync(User user)
+		public  Task UpdateUserAsync(User user)
 		{
 			context.Users.Update(user);
 			return Task.CompletedTask;

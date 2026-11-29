@@ -17,7 +17,7 @@ namespace ProductApp.WebApi.Controllers
 			return Ok(user);
 		}
 
-		[HttpGet("{id : int}")]
+		[HttpGet("{id:int}")]
 		public async Task<ActionResult<User>> GetUserByIdAsync(int id)
 		{
 			var user = await userService.GetUserByIdAsync(id);
@@ -43,7 +43,7 @@ namespace ProductApp.WebApi.Controllers
 			return Ok(updateUser);
 		}
 
-		[HttpDelete("{int:id}")]
+		[HttpDelete("{id:int}")]
 		public async Task<ActionResult<User>> DeleteUserAsync(int id)
 		{
 			var deleteuser = await userService.DeleteUserAsync(id);
@@ -51,9 +51,5 @@ namespace ProductApp.WebApi.Controllers
 				return NotFound();
 			return Ok(deleteuser);
 		}
-
-
-
-
 	}
 }

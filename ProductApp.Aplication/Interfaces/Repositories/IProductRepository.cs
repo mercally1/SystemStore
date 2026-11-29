@@ -1,4 +1,5 @@
-﻿using ProductApp.Domain.Entities;
+﻿
+using ProductApp.Domain.Entities;
 using System;
 using System.Collections.Generic;
 using System.Text;

@@ -39,19 +39,28 @@ namespace ProductApp.Application.Services
 			return mapper.Map<UserDto>(user);
 		}
 
-		public Task<bool> UpdateUserAsync(int id, UserUpdateDto userUpdateDto)
+		public async Task<bool> UpdateUserAsync(int id, UserUpdateDto userUpdateDto)
 		{
-			var updateUser = userRepository.UpdateAsync(id, userUpdateDto);
+			var updateUser = await userRepository.GetUserByIdAsync(id);
 			if (updateUser == null)
 				return false;
 
-			return mapper.Map<bool>(updateUser);
+			mapper.Map(userUpdateDto, updateUser);
 
+			updateUser.DateLastAccessAt = DateTime.Now;
+			await userRepository.UpdateUserAsync(updateUser);
+			var result = await unitOfWork.SaveChangesAsync();
+			return result <= 0;
 		}
 
-		public Task<bool> DeleteUserAsync(int id)
+		public async Task<bool> DeleteUserAsync(int id)
 		{
-			
+			var deleteUser = await userRepository.GetUserByIdAsync(id);
+			if (deleteUser == null)
+				return false;
+			await userRepository.DeleteAsync(deleteUser);
+			var	delete = await unitOfWork.SaveChangesAsync();
+			return delete > 0;
 		}
 	}
 }

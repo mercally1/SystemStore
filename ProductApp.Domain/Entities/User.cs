@@ -37,7 +37,7 @@ namespace ProductApp.Domain.Entities
 
 		public DateTime DateCreationAt { get; set; }
 
-		public DateTime DateLastAccessAt { get; set; }
+		public DateTime DateLastAccessAt { get; set; } 
 
 	}
 }
