@@ -1,0 +1,13 @@
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\bin\Debug\net10.0\ProductApp.Domain.deps.json
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\bin\Debug\net10.0\ProductApp.Domain.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\bin\Debug\net10.0\ProductApp.Domain.pdb
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.AssemblyInfoInputs.cache
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.AssemblyInfo.cs
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.sourcelink.json
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\refint\ProductApp.Domain.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductApp.Domain.pdb
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ref\ProductApp.Domain.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Domain\obj\Debug\net10.0\ProductA.34F30ECE.Up2Date

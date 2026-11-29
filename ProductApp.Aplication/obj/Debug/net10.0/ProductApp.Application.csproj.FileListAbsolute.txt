@@ -1,0 +1,16 @@
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\bin\Debug\net10.0\ProductApp.Application.deps.json
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\bin\Debug\net10.0\ProductApp.Application.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\bin\Debug\net10.0\ProductApp.Application.pdb
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\bin\Debug\net10.0\ProductApp.Domain.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\bin\Debug\net10.0\ProductApp.Domain.pdb
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.csproj.AssemblyReference.cache
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.AssemblyInfoInputs.cache
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.AssemblyInfo.cs
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.sourcelink.json
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductA.2FD14B52.Up2Date
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\refint\ProductApp.Application.dll
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ProductApp.Application.pdb
+C:\Users\jmerc\source\repos\learningGeneral\MyProyects\ProductApp\ProductApp.Aplication\obj\Debug\net10.0\ref\ProductApp.Application.dll
