@@ -24,6 +24,18 @@ namespace ProductApp.Application.Services
 			return mapper.Map<ProductDto>(product);
 		}
 
+		public async Task<ProductDto> CreateProductAsync(ProductCreateDto productDto)
+		{
+			var product = mapper.Map<Product>(productDto);
+
+			await productRepository.AddProductAsync(product);
+
+			var result = await unitOfWork.SaveChangesAsync();
+			if (result <= 0)
+				throw new Exception("Failed to create product.");
+			return mapper.Map<ProductDto>(product);
+		}  
+
 		public async Task<bool> UpdateProductAsync(int id, ProductUpdateDto productDto)
 		{
 			var product = await productRepository.GetProductByIdAsync(id);
@@ -50,16 +62,5 @@ namespace ProductApp.Application.Services
 		
 		}
 
-		public async Task<ProductDto> CreateProductAsync(ProductCreateDto productDto)
-		{
-			var product = mapper.Map<Product>(productDto);
-
-			await productRepository.AddProductAsync(product);
-
-			var result = await unitOfWork.SaveChangesAsync();
-			if (result <= 0)
-				throw new Exception("Failed to create product.");
-			return mapper.Map<ProductDto>(product);
-		}
 	}
 }

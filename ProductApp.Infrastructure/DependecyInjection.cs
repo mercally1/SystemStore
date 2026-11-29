@@ -25,6 +25,8 @@ namespace ProductApp.Infrastructure
 
 			services.AddScoped<IProductRepository, ProductRepository>();
 
+			services.AddScoped<IUserRepository, UserRepository>();
+
 			services.AddScoped<IUnitOfWork, UnitOfWork>();
 
 			return services;

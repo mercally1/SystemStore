@@ -18,7 +18,11 @@ namespace ProductApp.Application
 				cfg.AddProfile<ProductProfile>();
 			});
 
+			//Register los services
+
 			services.AddScoped<IProductService, ProductService>();
+
+			services.AddScoped<IUserService, UserService>();
 
 			return services;
 		}
