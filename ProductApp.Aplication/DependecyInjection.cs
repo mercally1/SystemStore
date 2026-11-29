@@ -2,9 +2,6 @@
 using ProductApp.Application.Interfaces.Services;
 using ProductApp.Application.Mappings;
 using ProductApp.Application.Services;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace ProductApp.Application
 {

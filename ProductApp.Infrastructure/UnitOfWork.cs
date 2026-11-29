@@ -1,8 +1,5 @@
 ﻿using ProductApp.Application.Interfaces;
 using ProductApp.Infrastructure.Data.AppDbContext;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace ProductApp.Infrastructure
 {

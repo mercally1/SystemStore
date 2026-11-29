@@ -1,8 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using ProductApp.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace ProductApp.Infrastructure.Data.AppDbContext
 {

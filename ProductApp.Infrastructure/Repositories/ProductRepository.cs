@@ -2,9 +2,6 @@
 using ProductApp.Application.Interfaces.Repositories;
 using ProductApp.Domain.Entities;
 using ProductApp.Infrastructure.Data.AppDbContext;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace ProductApp.Infrastructure.Repositories
 {

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace ProductApp.Application.Interfaces
+﻿namespace ProductApp.Application.Interfaces
 {
 	public interface IUnitOfWork
 	{

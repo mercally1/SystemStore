@@ -4,10 +4,6 @@ using ProductApp.Application.Interfaces;
 using ProductApp.Application.Interfaces.Repositories;
 using ProductApp.Application.Interfaces.Services;
 using ProductApp.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Runtime.CompilerServices;
-using System.Text;
 
 namespace ProductApp.Application.Services
 {
