@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BF487166-3F08-A224-FBCE-A4DCE00AE946}|ProductApp.Infrastructure\\ProductApp.Infrastructure.csproj|c:\\users\\jmerc\\source\\repos\\learninggeneral\\myproyects\\productapp\\productapp.infrastructure\\data\\appdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF487166-3F08-A224-FBCE-A4DCE00AE946}|ProductApp.Infrastructure\\ProductApp.Infrastructure.csproj|solutionrelative:productapp.infrastructure\\data\\appdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F69DDD57-04B9-5A7C-D951-F7E308D04D67}|ProductApp.Aplication\\ProductApp.Application.csproj|c:\\users\\jmerc\\source\\repos\\learninggeneral\\myproyects\\productapp\\productapp.aplication\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69DDD57-04B9-5A7C-D951-F7E308D04D67}|ProductApp.Aplication\\ProductApp.Application.csproj|solutionrelative:productapp.aplication\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,27 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20261129164905_AddUserTable.cs",
-              "DocumentMoniker": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs",
-              "RelativeDocumentMoniker": "ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs",
-              "ToolTip": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs",
-              "RelativeToolTip": "ProductApp.Infrastructure\\Migrations\\20261129164905_AddUserTable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Aplication\\Dtos\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "ProductApp.Aplication\\Dtos\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Aplication\\Dtos\\UserUpdateDto.cs",
+              "RelativeToolTip": "ProductApp.Aplication\\Dtos\\UserUpdateDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwAgAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T16:49:05.399Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Infrastructure\\Data\\AppDbContext\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "ProductApp.Infrastructure\\Data\\AppDbContext\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\jmerc\\source\\repos\\learningGeneral\\MyProyects\\ProductApp\\ProductApp.Infrastructure\\Data\\AppDbContext\\AppDbContext.cs",
-              "RelativeToolTip": "ProductApp.Infrastructure\\Data\\AppDbContext\\AppDbContext.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T16:48:08.264Z",
+              "WhenOpened": "2026-11-29T17:04:19.033Z",
               "EditorCaption": ""
             }
           ]
